@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="BG" x1="0" y1="0" x2=".65" y2="1">
+      <stop offset="0%" stop-color="#0f0a2e"/>
+      <stop offset="100%" stop-color="#080515"/>
+    </linearGradient>
+    <radialGradient id="GA" cx="28%" cy="26%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="GB" cx="74%" cy="64%" r="48%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity=".4"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="GC" cx="36%" cy="80%" r="38%">
+      <stop offset="0%" stop-color="#c026d3" stop-opacity=".2"/>
+      <stop offset="100%" stop-color="#c026d3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="MG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#ede5ff"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="MGW" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="VG" cx="50%" cy="50%" r="52%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity=".3"/>
+    </radialGradient>
+    <filter id="GL" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <filter id="NS" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="CP">
+      <rect width="512" height="512" rx="108"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" rx="108" fill="url(#BG)"/>
+  <g clip-path="url(#CP)">
+    <rect width="512" height="512" fill="url(#GA)"/>
+    <rect width="512" height="512" fill="url(#GB)"/>
+    <rect width="512" height="512" fill="url(#GC)"/>
+    <path d="M140,358 L220,150 L256,258 L292,150 L372,358"
+          stroke="url(#MGW)" stroke-width="52"
+          stroke-linecap="round" stroke-linejoin="round"
+          fill="none" filter="url(#GL)" opacity=".55"/>
+    <path d="M140,358 L220,150 L256,258 L292,150 L372,358"
+          stroke="url(#MG)" stroke-width="36"
+          stroke-linecap="round" stroke-linejoin="round"
+          fill="none"/>
+    <path d="M140,358 L220,150 L256,258 L292,150 L372,358"
+          stroke="#ffffff" stroke-opacity="0.12" stroke-width="16"
+          stroke-linecap="round" stroke-linejoin="round"
+          fill="none"/>
+    <rect width="512" height="512" filter="url(#NS)" opacity=".045"/>
+    <rect width="512" height="512" fill="url(#VG)"/>
+  </g>
+</svg>
