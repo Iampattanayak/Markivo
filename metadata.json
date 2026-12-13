@@ -1,0 +1,6 @@
+{
+  "name": "Markivo",
+  "description": "Offline-first notebook-style university internal marks manager for professors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

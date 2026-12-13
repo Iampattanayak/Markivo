@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Layer 1: Simulated glow effect of path with gradient MGW (violet) - Very Wide soft glow -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="72"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M140,358 L220,150 L256,258 L292,150 L372,358">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="140"
+                android:startY="150"
+                android:endX="372"
+                android:endY="358"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#12A78BFA" />
+                <item android:offset="1.0" android:color="#127C3AED" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer 2: Simulated glow effect - Medium wide glow -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="56"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M140,358 L220,150 L256,258 L292,150 L372,358">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="140"
+                android:startY="150"
+                android:endX="372"
+                android:endY="358"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#35A78BFA" />
+                <item android:offset="1.0" android:color="#357C3AED" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer 3: Simulated glow effect - Crisp core glow -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="44"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M140,358 L220,150 L256,258 L292,150 L372,358">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="140"
+                android:startY="150"
+                android:endX="372"
+                android:endY="358"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#70A78BFA" />
+                <item android:offset="1.0" android:color="#707C3AED" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer 4: Main Premium Ribbon Path with gradient MG (white to silver-purple) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="36"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M140,358 L220,150 L256,258 L292,150 L372,358">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="140"
+                android:startY="150"
+                android:endX="372"
+                android:endY="358"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFFF" />
+                <item android:offset="0.55" android:color="#EDE5FF" />
+                <item android:offset="1.0" android:color="#C4B5FD" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer 5: Specular Highlight Ribbon (12% opacity white) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1EFFFFFF"
+        android:strokeWidth="16"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M140,358 L220,150 L256,258 L292,150 L372,358" />
+
+    <!-- Layer 6: Ultra-Bright Core Highlight (for 3D glass sheen) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#50FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M140,358 L220,150 L256,258 L292,150 L372,358" />
+
+</vector>
