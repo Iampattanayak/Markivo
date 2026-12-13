@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- Replace src with your hosted logo or repo path, e.g. assets/markivo-logo.png -->
-<img src="app/src/main/res/drawable/ic_markivo_symbol.xml" alt="Markivo Logo" width="108" height="108" />
+<img src="docs/markivo-logo.svg" alt="Markivo Logo" width="112" height="112" />
 
 # Markivo
 
@@ -20,7 +19,7 @@
 </p>
 
 [Features](#-key-features) •
-[Screenshots](#-screenshots) •
+[App Workflow](#-app-workflow) •
 [Tech Stack](#-tech-stack) •
 [Architecture](#-architecture--data-model) •
 [Getting Started](#-getting-started) •
@@ -77,13 +76,29 @@ Every subject section lives in its own organized digital **Register**, complete 
 
 ---
 
+## 🧭 App Workflow
+
+```mermaid
+flowchart LR
+    A[📊 Dashboard] --> B[📚 Class Registers]
+    A --> C[➕ New Register]
+    A --> D[⚙️ Settings & Backup]
+    B --> E[📖 Inside Register]
+    C --> E
+    E --> F[👥 Students\nSingle / Bulk Paste / Copy]
+    E --> G[📝 Assessments\nMax Marks + Calendar Date]
+    E --> H[✏️ Marks Entry\nGrid Matrix or Individual Card]
+    E --> I[📄 Reports\nA4 PDF & UTF-8 CSV Export]
+```
+
+<!--
 ## 📱 Screenshots
+Once you upload screenshots to `docs/screenshots/` (or drag & drop them in GitHub's editor), remove these comment tags:
 
-> *Add your screenshots inside a `docs/screenshots/` folder and update the paths below.*
-
-| Dashboard | Class Registers | Marks Grid | PDF / Reports |
+| Dashboard | Class Registers | Marks Grid | Reports & PDF |
 | :---: | :---: | :---: | :---: |
 | <img src="docs/screenshots/dashboard.png" width="200" alt="Dashboard"/> | <img src="docs/screenshots/registers.png" width="200" alt="Class Registers"/> | <img src="docs/screenshots/marks_grid.png" width="200" alt="Marks Grid"/> | <img src="docs/screenshots/reports.png" width="200" alt="Reports"/> |
+-->
 
 ---
 
@@ -189,8 +204,8 @@ app/src/main/java/com/example/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/Markivo.git
-   cd Markivo
+   git clone https://github.com/<your-username>/markivo-android.git
+   cd markivo-android
    ```
 
 2. **Open in Android Studio**
